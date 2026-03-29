@@ -456,20 +456,14 @@ const Services = () => {
         <div className="space-y-32">
           {services.map((section, idx) => (
             <div key={idx} className="relative grid lg:grid-cols-12 gap-12 items-start">
-              {/* Vertical Label */}
-              <FadeIn className="lg:col-span-2 hidden lg:block">
-                <h3 className="text-6xl md:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#8AEDFF] via-[#D4A5FF] to-[#FFB870] uppercase tracking-tighter transform -rotate-90 origin-bottom-left absolute top-32 -left-12">
-                  {section.category}
-                </h3>
-              </FadeIn>
-              {/* Mobile Label */}
-              <FadeIn className="lg:hidden mb-8">
-                <h3 className="text-4xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#8AEDFF] via-[#D4A5FF] to-[#FFB870] uppercase tracking-tighter">
+              {/* Category Label */}
+              <FadeIn className="lg:col-span-3 mb-8 lg:mb-0">
+                <h3 className="text-4xl md:text-5xl lg:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-[#8AEDFF] via-[#D4A5FF] to-[#FFB870] uppercase tracking-tighter lg:sticky lg:top-32">
                   {section.category}
                 </h3>
               </FadeIn>
 
-              <div className="lg:col-span-10 lg:col-start-3 grid md:grid-cols-3 gap-8">
+              <div className="lg:col-span-9 grid md:grid-cols-3 gap-8">
                 {section.items.map((item, i) => (
                   <FadeIn key={i} delay={i * 0.1} className="h-full">
                     <div className="glass-card group h-full cursor-pointer">
